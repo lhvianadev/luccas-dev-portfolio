@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LUCCAS.DEV | Luccas Henrique - Ciência da Computação, Desenvolvimento e Segurança</title>
+  <meta name="description" content="Portfólio de Luccas Henrique, estudante de Ciência da Computação com foco em desenvolvimento de software, DevOps e Security Engineering.">
+  <meta name="theme-color" content="#05070b">
+  <meta property="og:title" content="LUCCAS.DEV">
+  <meta property="og:description" content="Portfólio de Luccas Henrique: desenvolvimento, redes e segurança da informação.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=10">
+  <link rel="stylesheet" href="css/responsive.css?v=10">
+</head>
+<body>
+<a class="skip-link" href="#home" data-i18n="skip">Ir para o conteúdo</a>
+
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="LUCCAS.DEV">LUCCAS<span>.DEV</span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+  <nav id="nav" class="nav">
+    <a href="#sobre" data-i18n="nav_about">Sobre</a>
+    <a href="#trajetoria" data-i18n="nav_path">Trajetória</a>
+    <a href="#tecnologias" data-i18n="nav_tech">Tecnologias</a>
+    <a href="#projetos" data-i18n="nav_projects">Projetos</a>
+    <a href="#objetivos" data-i18n="nav_goals">Objetivos</a>
+    <a href="#contato" data-i18n="nav_contact">Contato</a>
+    <button class="lang-toggle" id="lang-toggle" aria-label="Change language">EN</button>
+  </nav>
+</header>
+
+<main>
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="hero-hello" data-i18n="hero_hello">Olá, eu sou</p>
+    <h1>Luccas Henrique</h1>
+    <p class="hero-role" data-i18n="hero_role">Estudante de Ciências da Computação, com interesse em hardware, desenvolvimento de software e redes.</p>
+    <div class="hero-actions">
+      <a class="btn btn-ghost" href="#projetos" data-i18n="cta_projects">Ver projetos</a>
+      <a class="btn btn-ghost" href="#contato" data-i18n="cta_contact">Entrar em contato</a>
+    </div>
+  </div>
+  <div class="hero-side">
+    <!-- FOTO: coloque sua imagem em assets/img/foto.jpg. Se não existir, aparecem as iniciais. -->
+    <div class="photo-frame">
+      <img src="assets/img/foto.jpg" alt="Foto de Luccas Henrique" width="320" height="320" onerror="this.remove()">
+      <span class="photo-fallback" aria-hidden="true">LH</span>
+    </div>
+    <div class="terminal" aria-label="Terminal">
+      <div class="terminal-bar"><i></i><i></i><i></i><span>luccas@Kali: ~</span></div>
+      <pre class="terminal-body" id="terminal" aria-live="off"></pre>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="section">
+  <h2 data-i18n="about_title">Sobre mim</h2>
+  <div class="about-grid">
+    <div class="prose">
+      <p data-i18n="about_p1">Minha trajetória na tecnologia começou com a curiosidade sobre computadores e jogos, que evoluiu para o interesse em compreender como sistemas e aplicações funcionam. Atualmente, curso Ciências da Computação e desenvolvo meus conhecimentos em hardware, desenvolvimento de software e redes, buscando construir uma carreira sólida e contribuir com soluções tecnológicas.</p>
+    </div>
+    <div class="status-panel">
+      <div><span data-i18n="st_course">Curso</span><b data-i18n="st_course_v">Ciência da Computação</b></div>
+      <div><span data-i18n="st_focus">Foco</span><b data-i18n="st_focus_v">Hardware • Software • Redes</b></div>
+      <div><span data-i18n="st_status">Status</span><b class="online" data-i18n="st_status_v">Estudando e trabalhando como Auxiliar de TI na Sattva Controladoria</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAJETÓRIA -->
+<section id="trajetoria" class="section">
+  <h2 data-i18n="path_title">Trajetória</h2>
+  <ol class="timeline">
+    <!-- PROVISÓRIO: edite datas e textos. Para adicionar, copie um <li>. -->
+    <li class="reveal"><h3 data-i18n="tl1_t">Interesse por computadores</h3><p data-i18n="tl1_d">Meu interesse por tecnologia começou com os jogos. A curiosidade sobre como eles funcionavam despertou minha vontade de entender melhor os computadores e o mundo da tecnologia.</p></li>
+    <li class="reveal"><h3 data-i18n="tl2_t">Primeiros passos na programação</h3><p data-i18n="tl2_d">Meu primeiro contato com a programação aconteceu durante uma atividade escolar. Gostei tanto da experiência que comecei a me interessar cada vez mais pela área, o que me levou a escolher Ciência da Computação.</p></li>
+    <li class="reveal"><h3 data-i18n="tl3_t">Ciência da Computação</h3><p data-i18n="tl3_d">Iniciei minha graduação em Ciência da Computação na UNITRI logo após concluir o Ensino Médio. Entrei na faculdade aos 17 anos, por meio de uma bolsa de estudos.</p></li>
+  </ol>
+</section>
+
+<!-- TECNOLOGIAS -->
+<section id="tecnologias" class="section">
+  <h2 data-i18n="tech_title">Tecnologias</h2>
+  <!-- NÍVEIS PROVISÓRIOS: ajuste data-level para "solid", "learning" ou "goal" conforme a realidade -->
+  <ul class="legend">
+    <li><i class="dot solid"></i><span data-i18n="lv_solid">Consolidado</span></li>
+    <li><i class="dot learning"></i><span data-i18n="lv_learning">Em aprendizado</span></li>
+    <li><i class="dot goal"></i><span data-i18n="lv_goal">Objetivo futuro</span></li>
+  </ul>
+  <div class="tech-grid">
+    <div class="tech-group"><h3 data-i18n="g_dev">Desenvolvimento</h3><ul>
+      <li data-level="solid">HTML</li><li data-level="solid">CSS</li><li data-level="learning">JavaScript</li><li data-level="learning">Python</li><li data-level="learning">Java</li><li data-level="learning">PHP</li><li data-level="learning">SQL</li><li data-level="learning">MySQL</li></ul></div>
+    <div class="tech-group"><h3 data-i18n="g_infra">Infraestrutura</h3><ul>
+      <li data-level="learning" data-i18n="t_net">Redes de computadores</li><li data-level="learning">CyberOps</li><li data-level="learning" data-i18n="t_srv">Servidores</li></ul></div>
+    <div class="tech-group"><h3 data-i18n="g_int">Interesses</h3><ul>
+      <li data-level="goal" data-i18n="t_ai">Inteligência Artificial</li><li data-level="goal" data-i18n="t_auto">Automação</li><li data-level="goal">Cloud Computing</li><li data-level="learning" data-i18n="t_se">Engenharia de Software</li></ul></div>
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos" class="section">
+  <h2 data-i18n="proj_title">Projetos</h2>
+  <div class="project-grid" id="project-grid"></div>
+</section>
+
+<!-- OBJETIVOS -->
+<section id="objetivos" class="section">
+  <h2 data-i18n="goals_title">Objetivos profissionais</h2>
+  <p class="lead" data-i18n="goals_lead">Quero unir desenvolvimento de software, DevOps e Security Engineering: construir sistemas e garantir que sejam entregues com segurança.</p>
+  <div class="pipeline">
+    <div class="stage"><b>Dev</b><span data-i18n="p1">Construir software</span></div>
+    <div class="stage"><b>Ops</b><span data-i18n="p2">Entregar e operar</span></div>
+    <div class="stage"><b>Sec</b><span data-i18n="p3">Proteger o ciclo inteiro</span></div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="section">
+  <h2 data-i18n="contact_title">Contato</h2>
+  <p class="lead" data-i18n="contact_lead">Aberto a conversas sobre estágios, projetos e oportunidades.</p>
+  <div class="contact-list" id="contact-list"></div>
+  <a class="btn btn-ghost cv-link" href="assets/Luccas_Viana.pdf" download data-i18n="cv_download">Baixar currículo</a>
+</section>
+</main>
+
+<footer class="site-footer">© <span id="year"></span> LUCCAS.DEV</footer>
+<button class="to-top" id="to-top" aria-label="Voltar ao topo" hidden>↑</button>
+
+<script src="js/translations.js?v=10"></script>
+<script src="js/main.js?v=10"></script>
+</body>
+</html>

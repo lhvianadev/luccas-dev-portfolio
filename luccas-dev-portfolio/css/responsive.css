@@ -1,0 +1,13 @@
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:2.5rem;padding-top:6.5rem}
+  .about-grid,.tech-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .menu-toggle{display:block}
+  .nav{position:fixed;top:60px;right:0;left:0;flex-direction:column;align-items:flex-start;gap:0;padding:1rem 5vw 1.5rem;background:rgba(3,5,10,.97);border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .3s}
+  .nav.open{transform:none}
+  .nav a{padding:.7rem 0;width:100%}
+  .lang-toggle{margin-top:.6rem}
+  .section{padding:4rem 5vw}
+  .stage,.stage:first-child,.stage:last-child{border-radius:10px;flex-basis:100%;margin-bottom:.6rem}
+}
